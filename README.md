@@ -5,7 +5,7 @@ A comparative study of machine learning and deep learning models for forecasting
 Authors-
 Ketan Modgil,
 Mehak Sharma,
-Yuvraj Soni,
+Yuvraj Soni and 
 Srishti Ahuja
 
 Institute- 
@@ -21,16 +21,16 @@ Energy efficiency,
 Real-time cloud monitoring,
 Service reliability
 
-Models Used
-ARIMA – Statistical forecasting model
-Random Forest – Ensemble machine learning model
-LSTM – Deep learning sequence model
-GRU – Efficient recurrent neural network
-CNN-LSTM – Hybrid deep learning architecture
+Models Used are
+ARIMA: Statistical forecasting model,
+Random Forest: Ensemble machine learning model,
+LSTM: Deep learning sequence model,
+GRU: Efficient recurrent neural network and 
+CNN-LSTM: Hybrid deep learning architecture
 
-Key Findings
-Best Accuracy: GRU and LSTM (RMSE: 2.48)
-Most Efficient: GRU due to faster training and high accuracy
+Key Findings- 
+Best Accuracy: GRU and LSTM (RMSE: 2.48),
+Most Efficient: GRU due to faster training and high accuracy and
 Deep learning models achieved ~79% better accuracy than ARIMA
 
 Conclusion- 
